@@ -1,0 +1,13 @@
+{
+  "name": "socratic-math-tutor",
+  "version": "1.0.0",
+  "description": "Socratic Math Tutor Web Share and Applet Download Page",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "build": "mkdir -p public && (cp .build-outputs/app-debug.apk public/socratic-math-tutor.apk || cp app/build/outputs/apk/debug/app-debug.apk public/socratic-math-tutor.apk || echo 'Notice: APK file not found on disk')",
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {}
+}

@@ -1,0 +1,21 @@
+>>> Socratic Math Tutor Web Server running at http://0.0.0.0:3000/
+>>> Configured to proxy Socratic Android app downloads securely.
+[Request] GET /
+[Request] GET /socratic-math-tutor.apk
+[APK] Serving APK file from /app/applet/.build-outputs/app-debug.apk
+[Request] GET /socratic-math-tutor.apk
+[APK] Serving APK file from /app/applet/.build-outputs/app-debug.apk
+[Request] GET /socratic-math-tutor.apk
+[APK] Serving APK file from /app/applet/.build-outputs/app-debug.apk
+[Request] GET /socratic-math-tutor.apk
+[APK] Serving APK file from /app/applet/.build-outputs/app-debug.apk
+[Request] GET /socratic-math-tutor.apk
+[APK] Serving APK file from /app/applet/.build-outputs/app-debug.apk
+[Request] GET /socratic-math-tutor.apk
+[APK] Serving APK file from /app/applet/.build-outputs/app-debug.apk
+[Request] GET /socratic-math-tutor.apk
+[APK] Serving APK file from /app/applet/.build-outputs/app-debug.apk
+[Request] GET /socratic-math-tutor.apk
+[APK] Serving APK file from /app/applet/.build-outputs/app-debug.apk
+[Request] GET /
+[Request] GET /
